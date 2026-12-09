@@ -4,7 +4,7 @@ let porsi = 0
 
 // siapkan aset suara di variabel
 let suaramakan = new Audio("koinn.mp3")
-let suaramain = new Audio("berkurang.mp3")
+let suaramain = new Audio("tarik.mp3")
 let suarareset = new Audio("reset.mp3")
 
 function tabung() {
