@@ -27,8 +27,8 @@ function tabung() {
 // fungsi mengajak main kucing (porsi dikurangi 1)
 function tarik() {
   // efek suara main
-suaramakan.currentTime = 0
-  suaramakan.play()
+suaramain.currentTime = 0
+  suaramain.play()
   
   // 1. ambil teks dari input angkakotak teks
   let teksinput = document.getElementById('input-koin').value
